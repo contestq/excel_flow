@@ -1,0 +1,5 @@
+{
+  "name": "Excel Flow",
+  "description": "A modern, high-performance Excel viewer and editor. Upload spreadsheets, filter data in real-time by column, and export your refined datasets instantly.",
+  "requestFramePermissions": []
+}
